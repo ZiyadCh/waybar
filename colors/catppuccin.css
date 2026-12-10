@@ -1,0 +1,23 @@
+/* Translucent bar color (window#waybar and anything that should match it) */
+@define-color bg0 rgba(17, 17, 27, 0);
+/* Solid version, only for arrow glyphs that must stay opaque */
+@define-color bg0s rgba(17, 17, 27, 1.0);
+
+@define-color bg1 rgba(24, 24, 37, 1.0);
+@define-color bg2 rgba(30, 30, 46, 1.0);
+@define-color bg3 rgba(49, 45, 72, 1.0);
+@define-color bg4 rgba(68, 60, 98, 1.0);
+@define-color bg5 rgba(88, 76, 125, 1.0);
+@define-color bg6 rgba(124, 104, 178, 1.0);
+@define-color bg7 rgba(180, 190, 254, 1.0);
+
+@define-color fg0 rgba(253, 230, 255, 1.0);
+@define-color fg1 rgba(243, 218, 255, 1.0);
+@define-color fg2 rgba(230, 215, 255, 1.0);
+@define-color fg3 rgba(218, 215, 255, 1.0);
+@define-color fg4 rgba(235, 240, 255, 1.0);
+@define-color fg5 rgba(255, 245, 255, 1.0);
+@define-color fg6 rgba(17, 17, 27, 1.0);      /* dark text on bg7 */
+
+@define-color fg7 rgba(110, 85, 120, 1.0);    /* inactive */
+@define-color fg8 rgba(175, 130, 255, 1.0);   /* active */
